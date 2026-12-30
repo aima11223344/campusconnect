@@ -1,0 +1,16 @@
+GET http://localhost:3000/api/users
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+{
+  "id": 4,
+  "name": "Sara"
+}
+###
+POST http://localhost:3000/api/events
+Content-Type: application/json
+
+{
+  "title": "Web Development Workshop",
+  "date": "2027-01-15T10:00:00.000Z"
+}
