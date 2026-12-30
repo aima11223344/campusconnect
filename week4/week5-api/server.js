@@ -16,7 +16,11 @@ app.get("/api/users", (req, res) => {
     res.json(users);
 });
 app.post("/api/users", (req, res) => {
-    const newUser = req.body;
+    const newUser = {
+        id: users.length + 1,
+        name: req.body.name
+    };
+
     users.push(newUser);
     res.status(201).json(newUser);
 });
