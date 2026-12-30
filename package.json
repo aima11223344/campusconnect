@@ -1,0 +1,24 @@
+{
+  "name": "campusconnect",
+  "version": "1.0.0",
+  "description": "**Course:** MIS 457 – Web Based Application Programming   **Project Type:** Individual Project   **Student:** Aima Damirova",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aima11223344/campusconnect.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/aima11223344/campusconnect/issues"
+  },
+  "homepage": "https://github.com/aima11223344/campusconnect#readme",
+  "dependencies": {
+    "cors": "^2.8.6"
+  }
+}

@@ -1,4 +1,4 @@
-const API_URL = "https://jsonplaceholder.typicode.com/users";
+const API_URL = "http://localhost:3000/api/users";
 let users = [];
 
 const list = document.querySelector("#user-list");
@@ -9,7 +9,7 @@ function render(users) {
 
     for (const user of users) {
         const li = document.createElement("li");
-        li.textContent = user.name + " - " + user.email;
+        li.textContent = user.name;
         list.append(li);
     }
 }
